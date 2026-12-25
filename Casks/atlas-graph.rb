@@ -1,6 +1,6 @@
 cask "atlas-graph" do
-  version "1.4.0"
-  sha256 "d151cd00f575afbf2721f1faa8e47990bbca8228284c320427dd0501b4dac03b"
+  version "1.5.0"
+  sha256 "d7d37fcca889122afd711ff539e59dd6fc1a49bb229bf29ad644c1289b379e03"
 
   url "https://gerulata.com/download/atlas/#{version}/Atlas-#{version}-macos-universal.dmg"
   name "Atlas"
