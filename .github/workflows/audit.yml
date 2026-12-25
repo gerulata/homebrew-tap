@@ -14,7 +14,7 @@ jobs:
           mkdir -p "$(brew --repository)/Library/Taps/gerulata"
           ln -s "$GITHUB_WORKSPACE" "$(brew --repository)/Library/Taps/gerulata/homebrew-tap"
           # Homebrew 7 loads casks from third-party taps only once they are trusted.
-          if brew commands --quiet | grep -qx trust; then brew trust --tap gerulata/tap; fi
+          if grep -qx trust <<<"$(brew commands --quiet)"; then brew trust --tap gerulata/tap; fi
       - name: Style
         run: brew style gerulata/tap
       - name: Audit
